@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D SMAK — Студія 3D-друку та моделювання на замовлення</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="logo">3D <span>SMAK</span></a>
+            <nav class="nav" id="nav-menu">
+                <a href="#catalog" class="nav__link">Каталог виробів</a>
+                <a href="#custom-calc" class="nav__link">Друк на замовлення</a>
+                <a href="#materials" class="nav__link">Матеріали</a>
+            </nav>
+            <div class="header__actions">
+                <button class="cart-btn" id="open-cart-btn">
+                    🛒 Кошик <span class="cart-badge" id="cart-count">0</span>
+                </button>
+                <button class="burger" id="burger-btn" aria-label="Меню">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Перший екран -->
+    <section class="hero">
+        <div class="container hero__content">
+            <span class="hero__tag">FDM • SLA • 3D-моделювання • Київ та доставка по Україні</span>
+            <h1 class="hero__title">Точний 3D-друк прототипів, запчастин та кастомних виробів</h1>
+            <p class="hero__subtitle">Виготовляємо деталі будь-якої складності від 1 штуки до серійних партій за 24–48 годин. Обирайте готові вироби з каталогу або розрахуйте друк власної 3D-моделі.</p>
+            <div class="hero__btns">
+                <a href="#catalog" class="btn btn--primary">Перейти в каталог</a>
+                <a href="#custom-calc" class="btn btn--secondary">Розрахувати свою модель</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Мінікаталог товарів -->
+    <section class="catalog" id="catalog">
+        <div class="container">
+            <h2 class="section-title">Популярні вироби в каталозі</h2>
+            <div class="catalog__grid">
+                
+                <!-- Товар 1 -->
+                <div class="product-card">
+                    <div class="product-card__img">
+                        <img src="img/item1.jpg" alt="Модульний органайзер для інструментів">
+                    </div>
+                    <div class="product-card__body">
+                        <span class="product-material">PETG • Підвищена міцність</span>
+                        <h3>Модульний органайзер для столу</h3>
+                        <p>Зручна система комірок для інструментів, флешок, викруток та дрібниць.</p>
+                        <div class="product-controls">
+                            <select class="color-select">
+                                <option value="Чорний графіт">Колір: Чорний графіт</option>
+                                <option value="Білий матовий">Колір: Білий матовий</option>
+                                <option value="Сірий металік">Колір: Сірий металік</option>
+                            </select>
+                            <div class="product-bottom">
+                                <span class="product-price">420 ₴</span>
+                                <button class="btn btn--primary btn--sm add-to-cart" 
+                                        data-id="1" 
+                                        data-name="Модульний органайзер для столу" 
+                                        data-price="420">
+                                    + У кошик
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Товар 2 -->
+                <div class="product-card">
+                    <div class="product-card__img">
+                        <img src="img/item2.jpg" alt="Підставка для навушників та геймпада">
+                    </div>
+                    <div class="product-card__body">
+                        <span class="product-material">PLA+ • Еко-полімер</span>
+                        <h3>Підставка під навушники та геймпад</h3>
+                        <p>Стійка ергономічна конструкція для організації геймерського або робочого місця.</p>
+                        <div class="product-controls">
+                            <select class="color-select">
+                                <option value="Білий матовий">Колір: Білий матовий</option>
+                                <option value="Чорний графіт">Колір: Чорний графіт</option>
+                                <option value="Бірюзовий">Колір: Бірюзовий</option>
+                            </select>
+                            <div class="product-bottom">
+                                <span class="product-price">550 ₴</span>
+                                <button class="btn btn--primary btn--sm add-to-cart" 
+                                        data-id="2" 
+                                        data-name="Підставка під навушники та геймпад" 
+                                        data-price="550">
+                                    + У кошик
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Товар 3 -->
+                <div class="product-card">
+                    <div class="product-card__img">
+                        <img src="img/item3.jpg" alt="Посилена шестерня на замовлення">
+                    </div>
+                    <div class="product-card__body">
+                        <span class="product-material">Nylon / ABS • Інженерний</span>
+                        <h3>Ремкомплект шестерень для техніки</h3>
+                        <p>Зносостійкі шестерні для побутових приладів, електроінструменту та авто.</p>
+                        <div class="product-controls">
+                            <select class="color-select">
+                                <option value="Чорний графіт">Колір: Чорний графіт</option>
+                                <option value="Натуральний білий">Колір: Натуральний білий</option>
+                            </select>
+                            <div class="product-bottom">
+                                <span class="product-price">280 ₴</span>
+                                <button class="btn btn--primary btn--sm add-to-cart" 
+                                        data-id="3" 
+                                        data-name="Ремкомплект шестерень для техніки" 
+                                        data-price="280">
+                                    + У кошик
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Товар 4 -->
+                <div class="product-card">
+                    <div class="product-card__img">
+                        <img src="img/item4.jpg" alt="Дизайнерське кашпо для сукулентів">
+                    </div>
+                    <div class="product-card__body">
+                        <span class="product-material">PLA Silk • Глянцевий</span>
+                        <h3>Геометричне кашпо для рослин</h3>
+                        <p>Стильний полігональний горщик з дренажним піддоном для сучасного інтер'єру.</p>
+                        <div class="product-controls">
+                            <select class="color-select">
+                                <option value="Білий матовий">Колір: Білий матовий</option>
+                                <option value="Сріблястий шовк">Колір: Сріблястий шовк</option>
+                                <option value="Теракотовий">Колір: Теракотовий</option>
+                            </select>
+                            <div class="product-bottom">
+                                <span class="product-price">340 ₴</span>
+                                <button class="btn btn--primary btn--sm add-to-cart" 
+                                        data-id="4" 
+                                        data-name="Геометричне кашпо для рослин" 
+                                        data-price="340">
+                                    + У кошик
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Калькулятор індивідуального 3D-друку -->
+    <section class="calc-section" id="custom-calc">
+        <div class="container">
+            <h2 class="section-title">Розрахунок індивідуального друку (STL / STEP)</h2>
+            <div class="calc-card">
+                <div class="calc-inputs">
+                    <div class="form-group">
+                        <label for="filament-type">Оберіть матеріал (пластик):</label>
+                        <select id="filament-type">
+                            <option value="4.5">PLA — для декору, макетів та фігурок (4.5 ₴/г)</option>
+                            <option value="5.5" selected>PETG — міцний, вологостійкий, для деталей (5.5 ₴/г)</option>
+                            <option value="6.5">ABS — термостійкий, для авто та механізмів (6.5 ₴/г)</option>
+                            <option value="8.0">TPU — гнучкий гумоподібний пластик (8.0 ₴/г)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="weight-range">Орієнтовна вага моделі: <strong id="weight-display">80 г</strong></label>
+                        <input type="range" id="weight-range" min="10" max="500" step="5" value="80">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="infill-select">Щільність заповнення:</label>
+                        <select id="infill-select">
+                            <option value="1">Стандартна 20% (декор, корпуси)</option>
+                            <option value="1.2">Посилена 50% (навантажені вузли) +20%</option>
+                            <option value="1.45">Монолітна 100% (шестерні, кронштейни) +45%</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="calc-summary">
+                    <span>Вартість друку деталі:</span>
+                    <div class="calc-summary__price" id="custom-price">440 ₴</div>
+                    <p>Мінімальне замовлення — 150 ₴. Якщо немає готової 3D-моделі — створимо креслення за вашим ескізом або фото.</p>
+                    <button class="btn btn--primary" id="add-custom-to-cart">Додати друк деталі в кошик</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок матеріалів -->
+    <section class="materials" id="materials">
+        <div class="container">
+            <h2 class="section-title">Доступні технології та пластики</h2>
+            <div class="materials__grid">
+                <div class="mat-card">
+                    <h3>PLA / PLA+</h3>
+                    <p>Ідеальна гладкість поверхні та насичені кольори. Підходить для сувенірів, корпусів електроніки та архітектурних макетів.</p>
+                </div>
+                <div class="mat-card">
+                    <h3>PETG</h3>
+                    <p>Універсальний інженерний пластик. Не боїться вологи, перепадів температур та ударних навантажень.</p>
+                </div>
+                <div class="mat-card">
+                    <h3>ABS / Nylon</h3>
+                    <p>Максимальна термостійкість (до 100°C) та міцність на тертя для автомобільних деталей і шестерень.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Підвал -->
+    <footer class="footer">
+        <div class="container footer__content">
+            <a href="#" class="logo logo--light">3D <span>SMAK</span></a>
+            <p>© 2026 Студія 3D-друку «3D SMAK». Відправка Новою Поштою по всій Україні.</p>
+        </div>
+    </footer>
+
+    <!-- Висувний Кошик (Модальне вікно) -->
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-drawer">
+            <div class="cart-drawer__header">
+                <h3>Ваше замовлення</h3>
+                <button class="close-cart" id="close-cart-btn">&times;</button>
+            </div>
+            
+            <div class="cart-items" id="cart-items-container">
+                <p class="empty-msg">Кошик порожній. Оберіть виріб з каталогу або розрахуйте друк моделі.</p>
+            </div>
+
+            <div class="cart-drawer__footer">
+                <div class="cart-total">
+                    <span>Разом до сплати:</span>
+                    <strong id="cart-total-sum">0 ₴</strong>
+                </div>
+                <form id="checkout-form" class="checkout-form">
+                    <input type="text" placeholder="Ваше ім'я" required>
+                    <input type="tel" placeholder="+38 (0__) ___-__-__" required>
+                    <button type="submit" class="btn btn--primary" style="width: 100%;">Оформити замовлення</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
